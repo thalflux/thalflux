@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330" role="img" aria-label="Code">
+  <rect width="900" height="330" fill="#070707"/><rect width="900" height="330" fill="none" stroke="#262626" stroke-width="2"/>
+  <rect width="900" height="42" fill="#111"/><circle cx="26" cy="21" r="6" fill="#e63e00"/><circle cx="50" cy="21" r="6" fill="#555"/><circle cx="74" cy="21" r="6" fill="#555"/>
+  <text x="110" y="27" font-family="ui-monospace,monospace" font-size="14" fill="#9a9a9a">builder.py — genie logiciel</text>
+  <g font-family="ui-monospace,Consolas,monospace" font-size="19">
+    <text x="34" y="86"><tspan fill="#ff5a1f">class</tspan><tspan fill="#fff"> Builder</tspan><tspan fill="#9a9a9a">:</tspan></text>
+    <text x="70" y="124" fill="#d8d8d8">langages = [<tspan fill="#a3e635">"Python"</tspan>, <tspan fill="#a3e635">"Java"</tspan>, <tspan fill="#a3e635">"C"</tspan>, <tspan fill="#a3e635">"JavaScript"</tspan>]</text>
+    <text x="70" y="162" fill="#d8d8d8">stack = [<tspan fill="#7dd3fc">"React"</tspan>, <tspan fill="#7dd3fc">"Linux"</tspan>, <tspan fill="#7dd3fc">"Git"</tspan>, <tspan fill="#7dd3fc">"Docker"</tspan>]</text>
+    <text x="70" y="200" fill="#d8d8d8">reseaux = [<tspan fill="#ffd9c9">"CCNA"</tspan>, <tspan fill="#ffd9c9">"Kali"</tspan>, <tspan fill="#ffd9c9">"Wireshark"</tspan>]</text>
+    <text x="70" y="248"><tspan fill="#ff5a1f">def</tspan><tspan fill="#fff"> methode</tspan><tspan fill="#9a9a9a">(self):</tspan></text>
+    <text x="106" y="286"><tspan fill="#ff5a1f">return</tspan><tspan fill="#a3e635"> "construire, tester, documenter, refaire seul"</tspan></text>
+  </g>
+</svg>

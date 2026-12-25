@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Builder en reseaux">
+  <defs>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".38" stop-color="#e8e8e8"/>
+      <stop offset=".52" stop-color="#7d7d7d"/><stop offset=".62" stop-color="#cfcfcf"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="fire" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#2b0500"/><stop offset=".5" stop-color="#8f1d00"/><stop offset="1" stop-color="#ff4d00"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".28"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".08"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="360"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="#040404"/>
+    <polygon points="0,360 1200,140 1200,360" fill="url(#fire)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <circle cx="1040" cy="86" r="150" fill="#ff4d00" opacity=".14"/>
+    <circle cx="1040" cy="86" r="92" fill="none" stroke="#ff5a1f" stroke-opacity=".55" stroke-width="1.5"/>
+    <circle cx="1040" cy="86" r="58" fill="none" stroke="#fff" stroke-opacity=".28"/>
+    <text x="1040" y="104" text-anchor="middle" font-family="ui-monospace,Consolas,monospace" font-size="44" font-weight="700" fill="#fff">&gt;_</text>
+    <rect x="-300" y="0" width="240" height="360" fill="url(#shine)" transform="skewX(-18)">
+      <animate attributeName="x" values="-300;1500" dur="5s" repeatCount="indefinite"/>
+    </rect>
+    <text x="50" y="58" font-family="ui-monospace,Consolas,monospace" font-size="17" letter-spacing="4" fill="#ff5a1f">$ root@github:~# whoami</text>
+    <text x="46" y="178" font-family="Arial Black,Arial,sans-serif" font-size="118" font-weight="900" letter-spacing="-4" fill="url(#metal)">BUILDER</text>
+    <text x="610" y="158" font-family="Georgia,serif" font-size="58" font-style="italic" fill="#ff5a1f">en reseaux</text>
+    <rect x="50" y="202" width="520" height="3" fill="#ff4d00"/>
+    <text x="50" y="248" font-family="Arial,sans-serif" font-size="27" font-weight="800" letter-spacing="7" fill="#fff">RESEAUX · CYBERSECURITE · CODE</text>
+    <text x="50" y="290" font-family="ui-monospace,Consolas,monospace" font-size="17" fill="#ffd9c9">CCNA / Kali / Wireshark / Linux / Python / Java / React</text>
+    <g fill="#fff"><rect x="50" y="322" width="58" height="6"/><rect x="118" y="322" width="58" height="6" opacity=".45"/><rect x="186" y="322" width="58" height="6" opacity=".2"/></g>
+    <text x="1150" y="330" text-anchor="end" font-family="ui-monospace,monospace" font-size="14" letter-spacing="3" fill="#fff" opacity=".8">LABO ISOLE · RAPPORT A CHAQUE SESSION</text>
+  </g>
+</svg>
