@@ -67,12 +67,12 @@ Kali, Nmap, Wireshark, machines vulnerables en reseau isole. VirtualBox, KVM, Pr
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thalflux&show_icons=true&theme=dark&bg_color=050505&title_color=ff5a1f&icon_color=ff5a1f&text_color=ffffff&border_color=2a2a2a&hide_border=false" alt="Statistiques GitHub"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thalflux&layout=compact&theme=dark&bg_color=050505&title_color=ff5a1f&text_color=ffffff&border_color=2a2a2a" alt="Langages"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thalflux&theme=dark" alt="Statistiques GitHub"/>
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thalflux&theme=dark" alt="Statistiques GitHub"/>
 
 <img src="https://streak-stats.demolab.com?user=thalflux&theme=dark&background=050505&ring=ff4d00&fire=ff4d00&currStreakLabel=ff5a1f&sideLabels=ffffff&dates=9a9a9a&border=2a2a2a" alt="Serie de contributions"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=thalflux&bg_color=050505&color=ffffff&line=ff4d00&point=ff5a1f&area=true&area_color=8f1d00&hide_border=true" alt="Graphique d activite" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=thalflux&theme=dark&utcOffset=1" alt="Heures productives"/>
 
 </div>
 
